@@ -11,6 +11,8 @@
       "may_change": [
         "site/**",
         "docs/**",
+        "tools/**",
+        "tests/**",
         "README.md"
       ],
       "needs_owner_yes": [

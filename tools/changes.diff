@@ -1,0 +1,13 @@
+--- a/assets/feedback/envelope.mjs
++++ b/assets/feedback/envelope.mjs
+@@ line 13 @@
+-export const V = 1, DOMAIN = 'send.sgit.ai feedback v1\n'
++export const V = 1, DOMAIN = 'riskmandate evidence v1\n'
+@@ line 16 @@
+-const P256 = { name: 'ECDSA', namedCurve: 'P-256' }, IMAGES = ['image/png', 'image/jpeg', 'image/webp']
++const P256 = { name: 'ECDSA', namedCurve: 'P-256' }, IMAGES = ['image/png', 'image/jpeg', 'image/webp', 'text/plain', 'text/markdown', 'application/json', 'application/zip', 'application/octet-stream']
+--- a/assets/feedback/setup.mjs
++++ b/assets/feedback/setup.mjs
+@@ line 7 @@
+-export const MARK = 'feedback.', V = 1, KEY = 'send.sgit.ai.feedback', ON = 'send.sgit.ai.feedback-on'
++export const MARK = 'rm-evidence.', V = 1, KEY = 'send.sgit.ai.feedback', ON = 'send.sgit.ai.feedback-on'
